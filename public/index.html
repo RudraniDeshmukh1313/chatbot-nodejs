@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                AI
+            </div>
+
+            <div>
+
+                <h2>AI Assistant</h2>
+                <p>Your Smart Companion</p>
+
+            </div>
+
+        </div>
+
+        <button id="new-chat" class="new-chat-btn">
+            + New Chat
+        </button>
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="search-chat"
+                placeholder="Search conversations..."
+            >
+
+        </div>
+
+        <div class="history">
+
+            <h3>Recent Chats</h3>
+
+            <ul id="chat-history"></ul>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <button id="theme-btn" class="theme-btn">
+                Theme
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <header class="header">
+
+            <div>
+
+                <h1>AI Assistant</h1>
+
+                <span class="status">
+                    ● Online
+                </span>
+
+            </div>
+
+            <button
+                id="clear-chat"
+                class="clear-btn">
+
+                Clear Chat
+
+            </button>
+
+        </header>
+
+        <!-- Chat -->
+
+        <section
+            id="chat-box"
+            class="chat-box">
+
+            <div
+                id="welcome"
+                class="welcome">
+
+                <h2>
+                    Welcome 👋
+                </h2>
+
+                <p>
+
+                    Ask me anything.
+
+                    I can help you with coding,
+                    writing,
+                    brainstorming,
+                    explanations,
+                    and much more.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Typing Indicator -->
+
+        <div
+            id="typing-indicator"
+            class="typing hidden">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+        <!-- Input -->
+
+        <div class="input-area">
+
+            <button
+                id="attach-btn"
+                class="icon-btn"
+                title="Attachment">
+
+                📎
+
+            </button>
+
+            <textarea
+                id="user-input"
+                rows="1"
+                placeholder="Ask me anything..."></textarea>
+
+            <button
+                id="voice-btn"
+                class="icon-btn"
+                title="Voice">
+
+                🎤
+
+            </button>
+
+            <button
+                id="send-btn"
+                class="send-btn">
+
+                ➜
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
